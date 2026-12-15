@@ -50,12 +50,12 @@ Post-processing ([`src/postprocess.py`](src/postprocess.py)) also enforces anato
 ├── .gitignore
 ├── README.md
 ├── requirements.txt
-├── notebookf586eef10e (3).ipynb   # Original exploration, training, and validation notebook
+├── unet3d_glioma_segmentation.ipynb  # Exploration, training, validation, and aligned inference notebook
 └── src/
     ├── __init__.py
-    ├── model.py                   # ResBlock3D and UNet3D definitions
-    ├── postprocess.py             # Thresholding, connected-component filtering, WT/TC/ET nesting
-    └── infer.py                   # Sliding-window 3D inference & NIfTI/ZIP export CLI
+    ├── model.py                      # ResBlock3D and UNet3D definitions
+    ├── postprocess.py                # Thresholding, connected-component filtering, WT/TC/ET nesting
+    └── infer.py                      # Sliding-window 3D inference & NIfTI/ZIP export CLI
 ```
 
 ## Installation
